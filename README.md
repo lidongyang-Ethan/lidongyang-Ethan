@@ -2,6 +2,17 @@
 
 iOS / Swift engineer · Web developer · OSS maintainer · product builder
 
+## About
+
+I build small, focused developer tools — and ship them myself.
+
+Most of what I make runs entirely on your machine: no accounts, no servers, no telemetry.
+I work across Swift and iOS, TypeScript on the web, and Python for the odd automation, and
+I care more about handling the edge case correctly than about adding another feature.
+
+Right now I am building [JSONTurbo](https://dongyang.tech/jsonturbo/), a Chrome extension
+for reading JSON that the browser normally chokes on, and the Pro tier behind it.
+
 ## Projects
 
 ### Active
@@ -18,6 +29,11 @@ iOS / Swift engineer · Web developer · OSS maintainer · product builder
 - 📱 [harmonyos-handbook](https://github.com/lidongyang-Ethan/harmonyos-handbook) (2025) — Notes and demos while learning HarmonyOS.
 - 🏗️ [Front-Init-spec](https://github.com/lidongyang-Ethan/Front-Init-spec) (2025) — Front-end project scaffolding conventions.
 - 🌳 [react-org-tree](https://github.com/lidongyang-Ethan/react-org-tree) (2023) — A small React organization-tree component.
+
+## Writing
+
+- 🧾 [Blog](https://dongyang.tech/blog/) — notes on building small developer tools, and the details that bite.
+- 🔢 [Your JSON parser is eating the last four digits](https://dongyang.tech/blog/json-precision.html) — why `JSON.parse` silently corrupts 64-bit IDs, and why the usual fix does not work.
 
 ## Links
 
