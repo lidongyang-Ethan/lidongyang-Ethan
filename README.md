@@ -1,20 +1,24 @@
-# Ethan Li
+# Ethan Li / lidongyang-Ethan
 
-Frontend engineer building small, focused developer tools.
+Frontend engineer · Chrome extension & tooling builder
 
-Everything I ship runs locally — no accounts, no servers, no telemetry.
+## Projects
 
-### Shipping
+### Active
 
-**[JSONTurbo](https://github.com/lidongyang-Ethan/jsonturbo)** — read big JSON in Chrome without freezing the tab.
-`Chrome extension` · `TypeScript` · [Website](https://dongyang.tech/jsonturbo/)
+- 🧩 [JSONTurbo](https://github.com/lidongyang-Ethan/jsonturbo) (2026) — A Chrome extension that turns JSON pages into a fast, collapsible tree, with search across collapsed branches and one-click type definitions.
+- 📡 [Trace](https://github.com/lidongyang-Ethan/Trace) (2026) — An iOS network diagnostics panel for Alamofire, with privacy-aware capture and Chinese/English localization.
+- 🔍 [clipocr](https://github.com/lidongyang-Ethan/clipocr) (2026) — Cross-platform screenshot and clipboard OCR; returns text with bounding boxes, running on-device.
+- ⚙️ [vscode-env-manager](https://github.com/lidongyang-Ethan/vscode-env-manager) (2026) — A VS Code extension for managing `.env` files across multiple environments.
+- 🧠 [clipocr-skill](https://github.com/lidongyang-Ethan/clipocr-skill) (2026) — An OpenClaw skill wrapping clipocr for on-device OCR in agent workflows.
 
-**[Trace](https://github.com/lidongyang-Ethan/Trace)** — iOS network diagnostics panel for Alamofire, with privacy-aware capture.
-`Swift` · `iOS`
+### Archive
 
-**[clipocr](https://github.com/lidongyang-Ethan/clipocr)** — cross-platform screenshot and clipboard OCR with bounding boxes.
-`Python` · `RapidOCR`
+- 📱 [harmonyos-handbook](https://github.com/lidongyang-Ethan/harmonyos-handbook) (2025) — Notes and demos while learning HarmonyOS.
+- 🏗️ [Front-Init-spec](https://github.com/lidongyang-Ethan/Front-Init-spec) (2025) — Front-end project scaffolding conventions.
+- 🌳 [react-org-tree](https://github.com/lidongyang-Ethan/react-org-tree) (2023) — A small React organization-tree component.
 
-### Elsewhere
+## Links
 
-[dongyang.tech](https://dongyang.tech) · [dongyangdev@163.com](mailto:dongyangdev@163.com)
+- 🏠 [dongyang.tech](https://dongyang.tech)
+- 📮 [Email](mailto:dongyangdev@163.com)
