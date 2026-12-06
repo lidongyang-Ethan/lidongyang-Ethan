@@ -1,6 +1,6 @@
 # Ethan Li / lidongyang-Ethan
 
-iOS / Swift engineer · Web developer · product builder
+iOS / Swift engineer · Web developer · OSS maintainer · product builder
 
 ## Projects
 
