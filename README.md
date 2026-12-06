@@ -1,6 +1,6 @@
 # Ethan Li / lidongyang-Ethan
 
-Frontend engineer · Chrome extension & tooling builder
+iOS / Swift engineer · Web developer · product builder
 
 ## Projects
 
