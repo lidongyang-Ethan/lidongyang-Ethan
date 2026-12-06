@@ -6,6 +6,7 @@ iOS / Swift engineer · Web developer · OSS maintainer · product builder
 
 ### Active
 
+- 🔢 [exact-json](https://github.com/lidongyang-Ethan/exact-json) (2026) — A dependency-free JSON parser that keeps numeric literals `JSON.parse` silently corrupts: 64-bit IDs, trailing zeros, exponents.
 - 🧩 [JSONTurbo](https://github.com/lidongyang-Ethan/jsonturbo) (2026) — A Chrome extension that turns JSON pages into a fast, collapsible tree, with search across collapsed branches and one-click type definitions.
 - 📡 [Trace](https://github.com/lidongyang-Ethan/Trace) (2026) — An iOS network diagnostics panel for Alamofire, with privacy-aware capture and Chinese/English localization.
 - 🔍 [clipocr](https://github.com/lidongyang-Ethan/clipocr) (2026) — Cross-platform screenshot and clipboard OCR; returns text with bounding boxes, running on-device.
