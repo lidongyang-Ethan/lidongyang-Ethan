@@ -1,4 +1,4 @@
-# Ethan Li / lidongyang-Ethan
+# Li Dongyang / Ethan
 
 iOS / Swift engineer · Web developer · OSS maintainer · product builder
 
