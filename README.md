@@ -2,17 +2,6 @@
 
 iOS / Swift engineer · Web developer · OSS maintainer · product builder
 
-## About
-
-I build small, focused developer tools — and ship them myself.
-
-Most of what I make runs entirely on your machine: no accounts, no servers, no telemetry.
-I work across Swift and iOS, TypeScript on the web, and Python for the odd automation, and
-I care more about handling the edge case correctly than about adding another feature.
-
-Right now I am building [JSONTurbo](https://dongyang.tech/jsonturbo/), a Chrome extension
-for reading JSON that the browser normally chokes on, and the Pro tier behind it.
-
 ## Projects
 
 ### Active
